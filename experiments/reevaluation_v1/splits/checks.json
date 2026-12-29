@@ -1,0 +1,20 @@
+{
+  "train": {
+    "0": 5797,
+    "1": 203
+  },
+  "validation": {
+    "0": 1932,
+    "1": 68
+  },
+  "test": {
+    "0": 1932,
+    "1": 68
+  },
+  "train_validation_UDI": 0,
+  "train_validation_raw": 0,
+  "train_test_UDI": 0,
+  "train_test_raw": 0,
+  "validation_test_UDI": 0,
+  "validation_test_raw": 0
+}

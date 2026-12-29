@@ -1,0 +1,40 @@
+{
+  "python": "3.12.14 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:37:13) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "features": {
+    "A": [
+      "Type",
+      "Air",
+      "Process",
+      "RPM",
+      "Torque",
+      "Wear"
+    ],
+    "B": [
+      "Type",
+      "Air",
+      "Process",
+      "RPM",
+      "Torque",
+      "Wear",
+      "Temp_diff",
+      "Power",
+      "Torque_Wear"
+    ],
+    "C": [
+      "Type",
+      "Wear",
+      "Temp_diff",
+      "Power",
+      "Torque_Wear"
+    ]
+  },
+  "fold_positives": [
+    40,
+    40,
+    41,
+    41,
+    41
+  ],
+  "split_verified": true
+}
