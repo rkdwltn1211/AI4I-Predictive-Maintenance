@@ -1,0 +1,24 @@
+{
+  "files": {
+    "01.EDA.ipynb": "a75debdfad7667444182bc5972222fd18f82979bdce487eee75213d0def5f671",
+    "02_modeling.ipynb": "057184b29634458868a0a1d67a068d2e56f8bc5b3ac2e1bc2d449a5b665a95d1",
+    "03_business.ipynb": "3b35a0c3983f07d0e9df8c47a31cd32f1354e2b8d1af4debeabb5c2d77d4d751",
+    "app.py": "99215025fd3109d1a1926d4c0df2a1abc4956091a657c8240a32573d5491648b",
+    "lgbm_final.pkl": "38cf35149f7a31cef4328b6a47023875eedf4fc0af1dda7aa85885e19350dae6",
+    "README.md": "92be2ff8f534307084a91dce22b8a4265378e5989aff0a66baee505cab98bbff",
+    "requirements.txt": "db76c31f026353104669baf1c42aae188de9f206e32bbcc9fa7da60285a9e392",
+    "data/ai4i2020.csv": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+    "docs/screenshots/cost.png": "2cd8ddd0a8e3742d63a411223f8501c1717d87524635d8df9618590d7cfb76be",
+    "docs/screenshots/eda.png": "46d043a6ab1435f7a528ca998d43be7dedfa33929fd98f773d8a84c002f74124",
+    "docs/screenshots/prediction.png": "39313367766219ee9d8e4c5d424ab05c7263b9b011b35fc32dee11dd2f13952f",
+    "docs/screenshots/shap.png": "fa298bf72b970106cd24529b3c6859d29d9f60defec1a2a574dfeb542754d8e6",
+    "docs/screenshots/tt": "fe8edeeb98cc6d3b93cf2d57000254b84bd9eba34b4df7ce4b87db8b937b7703"
+  },
+  "unique_raw": 10000,
+  "unique_udi": 10000,
+  "target": {
+    "0": 9661,
+    "1": 339
+  },
+  "platform": "Windows-11-10.0.26300-SP0"
+}
