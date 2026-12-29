@@ -1,5 +1,7 @@
 # 🏭 설비 고장 위험 대시보드
 
+[**Live Demo · Random Forest 대시보드 열기**](https://ai4i-maintenance-dashboard.streamlit.app/)
+
 [UCI AI4I 2020](https://archive.ics.uci.edu/dataset/601/ai4i%2B2020%2Bpredictive%2Bmaintenance%2Bdataset) 합성 데이터로 입력 시점의 고장 여부를 분류하는 Streamlit 앱입니다. Random Forest의 판정과 SHAP 기여도를 확인하고, 예방정비 가정에 따라 월 비용을 비교할 수 있습니다. 미래 고장 시점이나 잔여 수명을 예측하지 않습니다.
 
 ## RF v1 실행 화면
@@ -88,11 +90,15 @@ Seed 2026, 계층화 Train 6,000 / Validation 2,000 / Test 2,000건입니다. �
 
 구축비와 운영비는 제외했습니다. 월 고장률, 사전 대응 가능 시간, 예방 성공률은 현장에서 검증되지 않았습니다. 연간 값은 동일 조건을 12개월 반복한 단순 환산입니다.
 
-## 변경 이력 및 배포 준비
+## 변경 이력 및 배포 환경
 
 1. [초기 LightGBM 프로젝트](https://github.com/rkdwltn1211/AI4I-Predictive-Maintenance/tree/454003d5fd16c8764e5b26037c3de8c684e90a32)의 Notebook 3개, `lgbm_final.pkl`, `docs/screenshots/`는 과거 기록입니다. 기존 저장 모델의 재평가 2,000건 중 1,618건은 마지막 교차검증 폴드 학습에 포함됐습니다.
 2. 별도 내부 재평가에서 모델 선택, 임계값 결정, 최종 평가를 분리했습니다. 초기 결과와 데이터 분할·입력·모델이 달라 동일 조건의 성능 향상으로 비교할 수 없습니다.
-3. 로컬 앱을 검증된 RF Pipeline에 연결했습니다. 기존 외부 데모에는 이 변경을 배포하지 않았습니다. 예측과 SHAP에서 같은 입력을 공유하고, 비용 계산에는 저장된 Test 지표를 사용합니다.
+3. 검증된 Random Forest 파이프라인을 Streamlit 앱에 연결했습니다. 예측과 SHAP에서 같은 입력을 공유하고, 비용 계산에는 저장된 Test 지표를 사용합니다.
+
+4. Streamlit Community Cloud의 Python 3.12에서 네 탭과 예측·SHAP 점수, 비용 시나리오 3개를 확인했습니다.
+
+GitHub 기본 브랜치는 `main`입니다. 대표 앱은 [`feature/rf-dashboard-v1`](https://github.com/rkdwltn1211/AI4I-Predictive-Maintenance/tree/feature/rf-dashboard-v1)의 `app.py`를 실행합니다. `main`에만 반영한 변경은 대표 앱에 자동으로 적용되지 않습니다. 배포 소스를 변경하기 전까지 이 브랜치를 유지하세요.
 
 배포 시 `app.py`, `dashboard/`, `.streamlit/config.toml`, `requirements.txt`, `data/ai4i2020.csv`와 아래 `experiments/reevaluation_v1/` 파일 구조를 유지하세요.
 
